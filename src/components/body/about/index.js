@@ -35,7 +35,9 @@ function About() {
             Sergio Omar Sánchez
           </h1>
           <h2 className={isDark ? "fullDiv" : "fullDivLight"}>
-            {es ? "Desarrollador Front-End..." : "Front-End Developer..."}
+            {es
+              ? "Administrador Salesforce | IA y Automatización..."
+              : "Salesforce Administrator | AI & Automation..."}
           </h2>
           <div className="about-imgDiv">
             <Blob />
@@ -45,21 +47,40 @@ function About() {
               width={350}
               height={280}
               alt="img of a man holding a notebook, representing myself"
-
             />
           </div>
         </div>
         <div className="div-for-mobile">
           <div className="about-text">
-            <h2>
-             { es? "Sobre mí" :
-              "About me..."}
-              </h2>
-            <p>
-              {es
-                ? "Desarrollador Front-end que se enorgullece de ofrecer experiencias de usuario excepcionales mediante la meticulosa creación de código que se ajusta al diseño previsto, creando sitios web visualmente impactantes y altamente interactivos."
-                : "A front-end developer who takes pride in delivering exceptional user experiences by meticulously crafting code that aligns with the intended design, creating visually stunning and highly interactive websites."}
-            </p>
+            <h2>{es ? "Sobre mí" : "About me..."}</h2>
+
+            {es ? (
+              <>
+                <p>
+                  Administrador Salesforce con experiencia práctica en Sales
+                  Cloud, Service Cloud, Flow Builder y Agentforce.
+                </p>
+                <p>
+                  Combino conocimientos de Salesforce con experiencia en
+                  desarrollo de software y operaciones de negocio para diseñar
+                  soluciones, automatizar procesos y mejorar la experiencia del
+                  cliente.
+                </p>
+              </>
+            ) : (
+              <>
+                <p>
+                  Salesforce Administrator with hands-on experience in Sales
+                  Cloud, Service Cloud, Flow Builder and Agentforce.
+                </p>
+                <p>
+                  I combine Salesforce expertise with a background in software
+                  development and business operations to design practical
+                  solutions, automate processes and improve customer
+                  experiences.
+                </p>
+              </>
+            )}
           </div>
           <div className="about-photo">
             <Dog />

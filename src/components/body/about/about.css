@@ -100,7 +100,7 @@
   overflow: hidden;
   letter-spacing: 4px;
   margin-top: 2px;
-  font-size: 30px;
+  font-size: 20px;
 }
 .about-imgLight {
   filter: drop-shadow(0 0 2px rgba(0, 0, 0, 0.813));
@@ -209,7 +209,7 @@
     white-space: nowrap;
     overflow: hidden;
     letter-spacing: 4px;
-    font-size: 15px;
+    font-size: 10px;
   }
   .fullDiv {
     border-right: 2px solid rgba(245, 245, 245, 0.662);
